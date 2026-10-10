@@ -6,15 +6,15 @@ Welcome to the official documentation for **MineAlphaProxy** — a lightweight M
 
 | Page | Description |
 |---|---|
-| [Installation](../../MineAlphaProxy/wiki/Installation) | Requirements, first launch, folder structure |
-| [Configuration](../../wiki/Configuration) | Full reference for `core.yml` |
-| [Console Commands](../../wiki/Console-Commands) | Built-in proxy commands |
-| [Modern Forwarding](../../wiki/Modern-Forwarding) | Setting up `forwarding.secret` and Paper backends |
-| [ViaProxy](../../wiki/ViaProxy) | Version support from 1.7.2 to 26.3 |
-| [Writing Plugins](../../wiki/Writing-Plugins) | Plugin API, annotations, examples |
-| [MineAlphaProxyTools](../../wiki/MineAlphaProxyTools) | Official admin tools plugin |
-| [Troubleshooting](../../wiki/Troubleshooting) | Common problems and fixes |
-| [FAQ](../../wiki/FAQ) | Frequently asked questions |
+| [Installation](../wiki/Installation) | Requirements, first launch, folder structure |
+| [Configuration](../wiki/Configuration) | Full reference for `core.yml` |
+| [Console Commands](../wiki/Console-Commands) | Built-in proxy commands |
+| [Modern Forwarding](../wiki/Modern-Forwarding) | Setting up `forwarding.secret` and Paper backends |
+| [ViaProxy](../wiki/ViaProxy) | Version support from 1.7.2 to 26.3 |
+| [Writing Plugins](../wiki/Writing-Plugins) | Plugin API, annotations, examples |
+| [MineAlphaProxyTools](../wiki/MineAlphaProxyTools) | Official admin tools plugin |
+| [Troubleshooting](../wiki/Troubleshooting) | Common problems and fixes |
+| [FAQ](../wiki/FAQ) | Frequently asked questions |
 
 ## Quick Links
 

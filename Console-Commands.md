@@ -171,7 +171,7 @@ For example, after installing `MineAlphaProxyTools`:
 | `/server <name>` | Switch server *(WIP)* |
 | `/tools` | Show all plugin commands |
 
-See [MineAlphaProxyTools](../../MineAlphaProxyTools) for full details.
+See [MineAlphaProxyTools](../../MineAlphaProxyToolsPlugin) for full details.
 
 ## Color Output
 

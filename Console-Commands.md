@@ -171,7 +171,7 @@ For example, after installing `MineAlphaProxyTools`:
 | `/server <name>` | Switch server *(WIP)* |
 | `/tools` | Show all plugin commands |
 
-See [MineAlphaProxyTools](../../wiki/MineAlphaProxyTools) for full details.
+See [MineAlphaProxyTools](../../MineAlphaProxyTools) for full details.
 
 ## Color Output
 
@@ -196,6 +196,6 @@ Tab completion is not yet implemented in `1.0.1-ALPHA`. It is planned for a futu
 
 ## Next Steps
 
-- [Modern Forwarding](../../wiki/Modern-Forwarding) - connect to Paper backends
-- [ViaProxy](../../wiki/ViaProxy) - multi-version support
-- [MineAlphaProxyTools](../../wiki/MineAlphaProxyTools) - plugin commands
+- [Modern Forwarding](../wiki/Modern-Forwarding) - connect to Paper backends
+- [ViaProxy](../wiki/ViaProxy) - multi-version support
+- [MineAlphaProxyTools](../wiki/MineAlphaProxyTools) - plugin commands

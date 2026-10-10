@@ -35,11 +35,11 @@ Welcome to the official documentation for **MineAlphaProxy** — a lightweight M
 
 New here? Follow this path:
 
-1. [Install MineAlphaProxy](../../wiki/Installation)
-2. Configure [core.yml](../../wiki/Configuration)
-3. Set up [Modern Forwarding](../../wiki/Modern-Forwarding)
-4. Read about [ViaProxy](../../wiki/ViaProxy) for multi-version support
-5. Add plugins: [Writing Plugins](../../wiki/Writing-Plugins)
+1. [Install MineAlphaProxy](../wiki/Installation)
+2. Configure [core.yml](../wiki/Configuration)
+3. Set up [Modern Forwarding](../wiki/Modern-Forwarding)
+4. Read about [ViaProxy](../wiki/ViaProxy) for multi-version support
+5. Add plugins: [Writing Plugins](../wiki/Writing-Plugins)
 
 ---
 

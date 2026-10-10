@@ -6,7 +6,7 @@ Welcome to the official documentation for **MineAlphaProxy** — a lightweight M
 
 | Page | Description |
 |---|---|
-| [Installation](../../wiki/Installation) | Requirements, first launch, folder structure |
+| [Installation](../../MineAlphaProxy/wiki/Installation) | Requirements, first launch, folder structure |
 | [Configuration](../../wiki/Configuration) | Full reference for `core.yml` |
 | [Console Commands](../../wiki/Console-Commands) | Built-in proxy commands |
 | [Modern Forwarding](../../wiki/Modern-Forwarding) | Setting up `forwarding.secret` and Paper backends |

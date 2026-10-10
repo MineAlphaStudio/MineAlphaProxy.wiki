@@ -53,7 +53,10 @@ repositories {
 }
 
 dependencies {
-    compileOnly(files("D:/MineAlphaProxy1/build/libs/MineAlphaProxy-1.0.1-ALPHA.jar"))
+    // Path to your MineAlphaProxy JAR (built from source, or downloaded from Releases).
+    // Replace the path below with the actual location on your machine.
+    compileOnly(files("PATH_TO_MINEALPHAPROXY_JAR"))
+
     compileOnly("net.kyori:adventure-api:4.24.0")
     compileOnly("org.slf4j:slf4j-api:2.0.13")
 }
@@ -68,7 +71,43 @@ tasks.jar {
 }
 ```
 
-Replace the JAR path with the actual location of your MineAlphaProxy build. The `compileOnly` scope means the API JAR is not bundled into your plugin - it comes from the proxy at runtime.
+**Replace `PATH_TO_MINEALPHAPROXY_JAR` with the full path to your MineAlphaProxy JAR.**
+
+Common locations:
+
+| OS | Example path |
+|---|---|
+| Windows | `D:/MineAlphaProxy/build/libs/MineAlphaProxy-1.0.1-ALPHA.jar` |
+| Linux | `/home/user/MineAlphaProxy/build/libs/MineAlphaProxy-1.0.1-ALPHA.jar` |
+| macOS | `/Users/user/MineAlphaProxy/build/libs/MineAlphaProxy-1.0.1-ALPHA.jar` |
+
+Use forward slashes `/` even on Windows - Gradle accepts them and they work cross-platform.
+
+**Recommended for distribution:** place the MineAlphaProxy JAR inside your plugin project's `libs/` folder and use a relative path:
+
+```kotlin
+compileOnly(files("libs/MineAlphaProxy-1.0.1-ALPHA.jar"))
+```
+
+This way, anyone who clones your plugin repository can build it without editing paths.
+
+### What is `compileOnly`?
+
+`compileOnly` tells Gradle: "Use this JAR to compile my code, but do not bundle it into my plugin's output JAR."
+
+This is important because:
+
+- MineAlphaProxy's API classes (`MineAlphaPlugin`, `MineAlphaPlayer`, etc.) are already present in the running proxy
+- Bundling them into your plugin would create duplicate classes and cause `LinkageError` at runtime
+- It keeps your plugin JAR small (a few KB instead of tens of MB)
+
+Use `compileOnly` for anything the proxy already provides:
+
+- The MineAlphaProxy JAR itself
+- Adventure API (chat components)
+- SLF4J (logging)
+
+Use `implementation` only for libraries that are **not** part of the proxy and must be bundled with your plugin.
 
 ### Step 4. `minealpha-plugin.yml`
 

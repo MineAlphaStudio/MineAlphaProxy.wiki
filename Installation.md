@@ -38,8 +38,8 @@ openjdk version "21.x.x"
 ## Download MineAlphaProxy
 
 1. Open the [Releases page](https://github.com/MineAlphaStudio/MineAlphaProxy/releases)
-2. Find the latest version (for example, `v1.0.1-alpha`)
-3. Download `MineAlphaProxy-1.0.1-ALPHA.jar`
+2. Find the latest version (for example, `v1.0.2-alpha`)
+3. Download `MineAlphaProxy-1.0.2-ALPHA.jar`
 
 **Note:** If the release does not include a JAR (because it is too large), build it yourself - see the next section.
 
@@ -56,7 +56,7 @@ cd MineAlphaProxy
 Output:
 
 ```
-build/libs/MineAlphaProxy-1.0.1-ALPHA.jar
+build/libs/MineAlphaProxy-1.0.2-ALPHA.jar
 ```
 
 ### Optional: Enabling built-in ViaProxy
@@ -78,13 +78,13 @@ Create a folder for the proxy and put the JAR inside:
 ```
 mkdir minecraft-proxy
 cd minecraft-proxy
-copy D:\Downloads\MineAlphaProxy-1.0.1-ALPHA.jar .
+copy D:\Downloads\MineAlphaProxy-1.0.2-ALPHA.jar .
 ```
 
 Start the proxy:
 
 ```
-java -jar MineAlphaProxy-1.0.1-ALPHA.jar
+java -jar MineAlphaProxy-1.0.2-ALPHA.jar
 ```
 
 ### On Windows
@@ -94,7 +94,7 @@ Create `run.bat` in the same folder:
 ```
 @echo off
 chcp 65001 >nul
-java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -jar MineAlphaProxy-1.0.1-ALPHA.jar
+java -Dfile.encoding=UTF-8 -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8 -jar MineAlphaProxy-1.0.2-ALPHA.jar
 pause
 ```
 
@@ -106,7 +106,7 @@ Create `run.sh`:
 
 ```
 #!/bin/bash
-java -Dfile.encoding=UTF-8 -jar MineAlphaProxy-1.0.1-ALPHA.jar
+java -Dfile.encoding=UTF-8 -jar MineAlphaProxy-1.0.2-ALPHA.jar
 ```
 
 Make it executable:

@@ -29,7 +29,7 @@ Welcome to the official documentation for **MineAlphaProxy** — a lightweight M
 - **Client versions:** 1.7.2 to 26.3 (via built-in ViaProxy)
 - **Backend version:** 1.20.2+ (Paper recommended)
 - **License:** MIT
-- **Current version:** `1.0.1-ALPHA`
+- **Current version:** `1.0.2-ALPHA`
 
 ## Getting Started
 

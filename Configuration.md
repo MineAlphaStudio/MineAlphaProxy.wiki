@@ -252,7 +252,7 @@ Fix the value in `core.yml` and restart.
 
 ## Environment Overrides
 
-Some values can be overridden through environment variables or JVM flags - useful for Docker deployments. This feature is not yet implemented in `1.0.1-ALPHA` and is planned for a future release.
+Some values can be overridden through environment variables or JVM flags - useful for Docker deployments. This feature is not yet implemented in `1.0.2-ALPHA` and is planned for a future release.
 
 ## Next Steps
 

@@ -19,13 +19,13 @@ Find your error message, apply the fix. If nothing here helps:
 **Fix:** Use `run.bat` on Windows, or quote each argument:
 
 ```
-java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" -jar MineAlphaProxy-1.0.1-ALPHA.jar
+java "-Dfile.encoding=UTF-8" "-Dstdout.encoding=UTF-8" -jar MineAlphaProxy-1.0.2-ALPHA.jar
 ```
 
 Or use the argument array in PowerShell:
 
 ```powershell
-$args = @("-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-jar", "MineAlphaProxy-1.0.1-ALPHA.jar")
+$args = @("-Dfile.encoding=UTF-8", "-Dstdout.encoding=UTF-8", "-jar", "MineAlphaProxy-1.0.2-ALPHA.jar")
 & java $args
 ```
 

@@ -192,7 +192,7 @@ On Windows, always launch the proxy through `run.bat` (which includes `chcp 6500
 
 ## Tab Completion
 
-Tab completion is not yet implemented in `1.0.1-ALPHA`. It is planned for a future release.
+Tab completion is not yet implemented in `1.0.2-ALPHA`. It is planned for a future release.
 
 ## Next Steps
 

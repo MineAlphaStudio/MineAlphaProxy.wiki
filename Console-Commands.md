@@ -198,4 +198,4 @@ Tab completion is not yet implemented in `1.0.1-ALPHA`. It is planned for a futu
 
 - [Modern Forwarding](../wiki/Modern-Forwarding) - connect to Paper backends
 - [ViaProxy](../wiki/ViaProxy) - multi-version support
-- [MineAlphaProxyTools](../wiki/MineAlphaProxyTools) - plugin commands
+- [MineAlphaProxyTools](github.com/minealphastudioplugins/MineAlphaProxyTools) - plugin commands
